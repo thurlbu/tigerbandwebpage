@@ -117,6 +117,20 @@
                 </div>
             </article>
 
+            <article class="text fullWidth expand" onclick="expand(this)">
+                <div class="expandButton">
+                    <img src="/img/logos/dropdownArrow.svg" width="75">
+                </div>
+                <h1>Basketball Pep Band</h1>
+                <h2>End of Fall and Beginning of Spring Semesters</h2>
+                <div class="staffBio">
+                <img class="articleImg" src="/img/PepBand.jpg">
+                    <p>The Basketball Pep Band performs at Men's and Women's home Basketball games at Littlejohn Coliseum and travels to post-season basketball tournaments around the country. The season begins in mid-late October and lasts through mid April.</p>
+                    <p>Auditions for the Basketball Pep Band will be the same as the audition for Tiger Band. Students who audition for and participate in Tiger Band DO NOT have to submit another audition, only students who do not participate in Tiger Band of that year.</p>
+                    <p>Auditions for the 2026 season are closed. A submission form and details for the 2027 season will be posted here during the fall semester of 2027.</p>
+                </div>
+            </article>
+
            
         </div>
 
