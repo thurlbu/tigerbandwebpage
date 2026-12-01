@@ -75,7 +75,20 @@
                 <h2>Fall and Spring Semesters</h2>
                 <div class="staffBio">
                      <img class="articleImg" src='/img/SymphonicBand.jpg'>
-                    <p></p>
+                    <p><b>Spring 2027 Symphonic Band Auditions</b></p>
+                    <br>
+                    <p><b>Video Submission Due Tuesday, January 5 at 12:00pm (Noon)</b></p>
+                    <br>
+                    <p>Please prepare two short excerpts demonstrating your lyrical and technical abilities. These can be from any music of your choosing such as an etude book, All-State Audition piece, concerto, solo, etc. 2-4 minutes of total music is plenty.</p>
+                    <br>
+                    <p>Your video must:</p>
+                    <ol>
+                    <li>Be filmed in one continuous take (including time between selections).</li>
+                    <li>Be completely unedited.</li>
+                    <li>Have an uninhibited view of your embouchure and your hands on the keys/valves for the entire video.</li>
+                   </ol>
+                    <br>
+                    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSe4_ZrCG6vjBpnurXDAxNLag68rPweizwGlt9115lC12-PUGA/viewform">Please upload your video using this link.</a></p>
                     </div>
             </article>
 
@@ -87,7 +100,8 @@
                 <h2>Spring Semester</h2>
                 <div class="staffBio">
                 <img class="articleImg" src="/img/ConcertBand.jpg">
-                    <p></p>
+                    <p>Woodwind players, brass players, and percussionists who have previous experience performing on their instrument are invited to sign up and perform with the Clemson University Concert Band.</p>
+                    <p>No audition is required and the band rehearses on Tuesdays from 4:00pm-6:00pm in the spring semester only.</p>
                 </div>
             </article>
 
