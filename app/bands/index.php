@@ -49,7 +49,7 @@
 
     <div id="Col2FlexContent">
         <div id="col1Flex">
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/band.html" target="_blank">
+            
               <article class="text">
                 <h1>Symphonic Band</h1>
                     <img class="articleImg" src='/img/SymphonicBand.jpg'>
@@ -57,8 +57,8 @@
                 <p>Frequent campus concerts and tour appearances have earned high national praise for this band. Previous tours have included performances at the 2012 London Olympics, Carnegie Hall, Lincoln Center, The SCMEA Conference in Columbia, SC, New Orleans' Jackson Square, and Walt Disney World.</p>
                 <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/band.html" target="_blank">
+           
+           
               <article class="text">
                   <h1>Jazz Ensemble, "The Jungaleers"</h1>
                       <img class="articleImg" src='/img/JazzEnsemble.jpg'>
@@ -67,9 +67,9 @@
                   <p>The Jungaleers have a long and storied history on the Clemson University campus. Consider becoming a part of the tradition by auditioning for the jazz band this semester!</p>
                   <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
+           
 
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/band.html" target="_blank">
+        
               <article class="text">
                   <h1>Basketball Pep Band</h1>
                   <img class="articleImg" src='/img/PepBand.jpg'>
@@ -77,9 +77,9 @@
                   <p>In addition to playing at home games, a smaller portion of the pep band also travels to post season tournaments. In recent years, Pep Band members have had the opportunity to travel to Greensboro, Kansas City, Buffalo, Washington DC, Brooklyn, Manhattan, San Diego, and Omaha.</p>
                   <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
+          
 
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/percussion.html" target="_blank">
+           
               <article class="text">
                   <h1>Percussion Ensemble &amp; Steel Band</h1>
                     <img class="articleImg" src='/img/SteelBand.jpg'>
@@ -89,20 +89,18 @@
                   <p>The Clemson Steel Band performed with steelpan virtuoso Liam Teague in April 2016 and has also performed with Tom Miller, Chris Wabich, and Arthur Lipner among others. </p>
                   <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
+          
         </div>
 
         <div id="col2Flex">
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/band.html" target="_blank">
+       
               <article class="text">
                   <h1>Concert Band</h1>
                       <img class="articleImg" src='/img/ConcertBand.jpg'>
                   <p>The Clemson University Concert Band is open to all University students and community members without audition. The band rehearses once a week during the spring semester and presents a popular concert in April.</p>
                   <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for more information!</p>
               </article>
-            </a>
-
-            <a href="https://www.clemson.edu/caah/academics/performing-arts/perform/band.html" target="_blank">
+           
               <article class="text">
                   <h1>Jazz Combos</h1>
                       <img class="articleImg" src='/img/Combo.jpg'>
@@ -111,7 +109,7 @@
                   <p>Special attention is given jazz theory and the application of scalar and modal concepts, harmonic function and substitution, rhythmic development, music reading skills and technical proficiency.</p>
                   <p>Please <a href="https://tband.people.clemson.edu/auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
+          
 
             <a href="http://tband.people.clemson.edu/contact/">
               <article class="text">
@@ -124,7 +122,7 @@
               </article>
             </a>
 
-            <a href="http://tband.people.clemson.edu/drumline/" target="_blank">
+           
               <article class="text">
                   <h1>Clemson University Drumline (CUD)</h1>
                       <img class="articleImg" src='/img/clemson-tiger-band-fiesta-bowl-2016-726.jpg'>
@@ -133,7 +131,7 @@
                   <p>The Clemson Drumline is sponsored by Yamaha Marching Percussion, Sabian Cymbals, Remo Drumheads, and Vic Firth Drumsticks. We greatly value the relationships we have with all of our sponsors.</p>
                   <p>Please <a href="https://tband.people.clemson.edu/drumline/video_auditions/">click here</a> for audition information!</p>
               </article>
-            </a>
+           
         </div>
     </div>
 
